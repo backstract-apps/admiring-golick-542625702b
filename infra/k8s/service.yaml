@@ -1,0 +1,13 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: admiring-golick-542625702b-srv
+  namespace: apps-dev
+spec:
+  selector:
+    app: admiring-golick-542625702b
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
